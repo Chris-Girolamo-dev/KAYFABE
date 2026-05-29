@@ -1,0 +1,18 @@
+{
+  "name": "Kayfabe — Apex Wrestling",
+  "short_name": "Kayfabe",
+  "description": "A choice-driven wrestling RPG where rivalries define your career.",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0d0e12",
+  "background_color": "#0d0e12",
+  "icons": [
+    {
+      "src": "/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
